@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cars 'R' Us</title>
+<link rel="icon" type="image/x-icon" href="photos/favicon.svg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+</head>
+<body>
+<div id="accessibility_menu">
+    <a href="#">
+    <img src="photos/settings_accessibility_icon.svg" width="24" height="24"> Accessibility
+    </a>
+</div>
+<div id="accessibility_panel"><a id="change_contrast" href="#">High Contrast</a></div>
+
+
+<div class="logobar">
+    <a target="_self" href="">
+        <img id="logo" src="photos/logo_colour.svg" alt="CARS 'R' US logo">
+    </a>
+</div>
+
+<div class="topnav" id="myTopnav">
+  <a href="#" class="active"><img src="photos/home_icon_black.svg" width="24" height="24"> Home</a>
+  <a href="product.html" onmouseover="this.firstChild.src='photos/car_tag_icon_black.svg'" onmouseout="this.firstChild.src='photos/car_tag_icon_white.svg'"><img src="photos/car_tag_icon_white.svg" width="24" height="24"> Stock List</a>
+  <a href="checkout.html" onmouseover="this.firstChild.src='photos/shopping_cart_icon_black.svg'" onmouseout="this.firstChild.src='photos/shopping_cart_icon_white.svg'"><img src="photos/shopping_cart_icon_white.svg" width="24" height="24"> Checkout</a>
+  <a href="javascript:void(0);" class="icon" onclick="navbarFunction()">
+      <i class="fa fa-bars"></i>
+  </a>
+</div>
+
+<div class="banner-slideshow-container">
+<div class="bannerSlides fade">
+    <a target="_blank" href="product.html">
+        <img src="photos/banner_honda_accord.svg" style="width:100%" alt="Honda Accord 2025: Preview Now">
+    </a>
+</div>
+
+<div class="bannerSlides fade">
+    <a target="_blank" href="product.html">
+        <img src="photos/banner_2025_resales.svg" style="width:100%" alt="2025 Resales: Now In Stock (Jeep, Mazda, Hyundai, Volkswagen)">
+    </a>
+</div>
+
+<div class="bannerSlides fade">
+    <a target="_blank" href="product.html">
+        <img src="photos/banner_certified_range.svg" style="width:100%" alt="See our certified bargain range now! Prices less than £25,000!">
+    </a>
+</div>
+
+<div class="bannerSlides fade">
+    <a target="_blank" href="product.html">
+        <img src="photos/banner_toyota_camry.svg" style="width:100%" alt="May we recommend... (Five Gold Stars) Toyota Camry 2025">
+    </a>
+</div>
+</div>
+<br>
+
+<div class="welcome sections">
+    <h1>Welcome to Cars 'R' Us!</h1>
+    <p>The World's <em>Premier</em> Car Dealership</p>
+</div>
+
+<br>
+
+<div class="stock_list sections">
+    <h2>Our Stock</h2>
+    <div class="cars_list">
+        <div class="responsive">
+          <div class="gallery car_gallery">
+            <a target="_blank" href="product.html">
+              <img src="photos/mazda_cx-30.svg" alt="Red Mazda CX-30 2025" width="600" height="400">
+            </a>
+              <div class="desc"><h3>Mazda CX-30 2025</h3></div>
+          </div>
+        </div>
+
+
+        <div class="responsive">
+          <div class="gallery car_gallery">
+            <a target="_blank" href="product.html">
+              <img src="photos/jeep_renegade.svg" alt="Jeep Renegade 2025" width="600" height="400">
+            </a>
+              <div class="desc"><h3>Jeep Renegade 2025</h3></div>
+          </div>
+        </div>
+
+        <div class="responsive">
+          <div class="gallery car_gallery">
+            <a target="_blank" href="product.html">
+              <img src="photos/audi_gt.svg" alt="Audi e-tron GT quattro" width="600" height="400">
+            </a>
+            <div class="desc"><h3>Audi e-tron GT quattro</h3></div>
+          </div>
+        </div>
+
+        <div class="responsive">
+          <div class="gallery car_gallery">
+            <a target="_blank" href="product.html">
+              <img src="photos/ford_mustang.svg" alt="Ford Mustang GT 2025" width="600" height="400">
+            </a>
+            <div class="desc"><h3>Ford Mustang GT 2025</h3></div>
+          </div>
+        </div>
+
+        <div class="clearfix"></div>
+
+        <h3>View our full range on our <a href="product.html" target="_blank">Stock List.</a></h3>
+    </div>
+</div>
+
+<div class="brand_list sections">
+    <h2>Brands We Stock</h2>
+    <div class="brands">
+        <div class="responsive">
+          <div class="gallery">
+            <img src="photos/Honda_logo.svg" alt="Honda Logo" width="600" height="200">
+          </div>
+        </div>
+
+        <div class="responsive">
+          <div class="gallery">
+            <img src="photos/Hyundai_logo.svg" alt="Hyundai Logo" height="200">
+          </div>
+        </div>
+
+        <div class="responsive">
+          <div class="gallery">
+            <img src="photos/Jeep_logo.svg" alt="Jeep Logo" width="600" height="200">
+          </div>
+        </div>
+
+        <div class="responsive">
+          <div class="gallery">
+            <img src="photos/KIA_logo.svg" alt="Kia Logo" width="600" height="200">
+          </div>
+        </div>
+
+        <div class="clearfix"></div>
+
+        <div class="responsive">
+          <div class="gallery">
+            <img src="photos/Volkswagen_logo.svg" alt="Volkswagen Logo" width="600" height="200">
+          </div>
+        </div>
+
+        <div class="responsive">
+          <div class="gallery">
+            <h2 class="gallery" style="height: 120px; width: 600px; margin: 0; padding-top: 80px">...And many more!</h2>
+          </div>
+        </div>
+
+        <div class="clearfix"></div>
+    </div>
+</div>
+
+<div class="reviews sections">
+    <h2>Our Reviews</h2>
+    <div class="reviews_gallery">
+        <div class="review_item">
+            <p class="review_text">"Cars 'R' Us are simply the best in the world. Period."</p>
+            <p class="review_name">Barney McAmerican</p>
+            <p class="review_location">Memphis TN, USA</p>
+        </div>
+        <div class="review_item">
+            <p class="review_text">"Thank you, Cars 'R' Us for being the greatest across the globe. Full stop."</p>
+            <p class="review_name">Hamish MacBeth</p>
+            <p class="review_location">Kingussie, Scottish Highlands</p>
+        </div>
+    </div>
+</div>
+
+<div class="newsletter sections">
+    <h2>Register for our Newsletter</h2>
+    <p>We'll send you our latest deals, certified bargains, and dealer's choices straight to your email inbox.</p>
+
+    <form name="newsletterForm" onsubmit="return validateNewsletterForm()" method="post">
+        <label for="fname">First name:</label><br>
+        <input type="text" id="fname" name="fname" value=""><br><br>
+        <label for="lname">Last name:</label><br>
+        <input type="text" id="lname" name="lname" value=""><br><br>
+        <label for="emailaddress">Email Address:</label><br>
+        <input type="text" id="emailaddress" name="emailaddress" value=""><br><br>
+        <input type="submit" value="Submit">
+    </form>
+</div>
+
+<div class="map sections">
+    <h2>Come Visit Us</h2>
+    <div class="map_side">
+        <iframe src="https://www.google.com/maps/d/u/1/embed?mid=1NJ8jME3ZurXCYgGRsSIcve3vUZMeSeY&ehbc=2E312F&noprof=1" style="width: 100%; height: 400px"></iframe>
+    </div>
+    <div class="address_side">
+        <h3>Address:</h3>
+        <p>32 Claiborne St, Camden, AL 36726, United States</p>
+        <h3>Opening Hours:</h3>
+        <h4>Monday to Friday</h4>
+        <p>09:00 to 19:30 (Closed for lunch 13:00 to 14:30)</p>
+        <h4>Saturday & Sunday</h4>
+        <p>13:00 to 17:30</p>
+        <br>
+        <h4>We look forward to welcoming you for a visit and test drive.</h4>
+        <br>
+        <br>
+        <br>
+    </div>
+</div>
+
+<div class="test_drive sections">
+    <h2>Why not book a test drive right now?</h2>
+    <form name="testDriveForm" onsubmit="return validateTestDriveForm()" method="post">
+        <p>Pick a Date: <input type="text" id="date"></p>
+        <label for="car">Select a Car Model: </label>
+        <select name="car" id="car">
+            <option>Mazda CX-30 2025</option>
+            <option>Jeep Renegade 2025</option>
+            <option>Audi e-tron GT quattro</option>
+            <option>Ford Mustang GT 2025</option>
+            <option selected="selected">Pick an option</option>
+        </select>
+        <br><br>
+        <label for="fname">First name: </label><input type="text" id="fname" name="fname" value=""><br><br>
+        <label for="lname">Last name: </label><input type="text" id="lname" name="lname" value=""><br><br>
+        <label for="emailaddress">Email Address: </label><input type="text" id="emailaddress" name="emailaddress" value=""><br><br>
+        <input type="submit" value="Submit">
+    </form>
+</div>
+
+<script src="Code.js"></script>
+
+</body>
+</html>

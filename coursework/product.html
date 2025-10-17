@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/x-icon" href="photos/favicon.svg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Dealership</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="logobar">
+    <a target="_self" href="index.html">
+        <img id="logo" src="photos/logo_colour.svg" alt="CARS 'R' US logo">
+    </a>
+</div>
+
+
+<!-- Pop-up confirmation message -->
+<div id="cart-popup" class="cart-popup">Car added to cart ✅</div>
+
+  <!-- ====== Header with Home + Cart ====== -->
+  <header>
+    <div class="topnav" id="myTopnav">
+  <a href="index.html" class="active"><img src="photos/home_icon_black.svg" width="24" height="24"> Home</a>
+  <a href="product.html" onmouseover="this.firstChild.src='photos/car_tag_icon_black.svg'" onmouseout="this.firstChild.src='photos/car_tag_icon_white.svg'"><img src="photos/car_tag_icon_white.svg" width="24" height="24"> Stock List</a>
+  <a href="checkout.html" onmouseover="this.firstChild.src='photos/shopping_cart_icon_black.svg'" onmouseout="this.firstChild.src='photos/shopping_cart_icon_white.svg'"><img src="photos/shopping_cart_icon_white.svg" width="24" height="24"> Checkout</a>
+  <a href="javascript:void(0);" class="icon" onclick="navbarFunction()">
+      <i class="fa fa-bars"></i>
+  </a>
+</div>
+    <div class="banner-slideshow-container">
+     <img src="photos/banner_stock_list.svg" style="width:100%" alt="Stock List">
+    </div>
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- ====== Car Listings ====== -->
+  <div class="car-container">
+
+    
+    <div class="car" id="car1">
+  <div class="slideshow-container">
+    <img src="images/img1.1.jpg" alt="Car 1" class="car-image">
+  </div>
+  <h2>Hyundai Kona 2025</h2>
+  <p>Price: $25,000</p>
+  <button class="prev" onclick="prevSlide(1)">&#10094;</button>
+  <button class="next" onclick="nextSlide(1)">&#10095;</button>
+  <button class="details-btn" data-car="1">More Details</button>
+  <button class="add-to-cart-btn" data-car="1" data-name="Hyundai Kona 2025" data-price="25000">Add to Cart</button>
+</div>
+
+<div class="car" id="car2">
+  <div class="slideshow-container">
+    <img src="images/img2.1.jpg" alt="Car 2" class="car-image">
+  </div>
+  <h2>Honda Accord 2025</h2>
+  <p>Price: $30,000</p>
+  <button class="prev" onclick="prevSlide(2)">&#10094;</button>
+  <button class="next" onclick="nextSlide(2)">&#10095;</button>
+  <button class="details-btn" data-car="2">More Details</button>
+  <button class="add-to-cart-btn" data-car="2" data-name="Honda Accord 2025" data-price="30000">Add to Cart</button>
+</div>
+
+<div class="car" id="car3">
+  <div class="slideshow-container">
+    <img src="images/img3.1.jpg" alt="Car 3" class="car-image">
+  </div>
+  <h2>Toyota Camry 2025</h2>
+  <p>Price: $28,500</p>
+  <button class="prev" onclick="prevSlide(3)">&#10094;</button>
+  <button class="next" onclick="nextSlide(3)">&#10095;</button>
+  <button class="details-btn" data-car="3">More Details</button>
+  <button class="add-to-cart-btn" data-car="3" data-name="Toyota Camry 2025" data-price="28500">Add to Cart</button>
+</div>
+
+<div class="car" id="car4">
+  <div class="slideshow-container">
+    <img src="images/img4.1.jpg" alt="Car 4" class="car-image">
+  </div>
+  <h2>Kia Seltos 2025</h2>
+  <p>Price: $32,000</p>
+  <button class="prev" onclick="prevSlide(4)">&#10094;</button>
+  <button class="next" onclick="nextSlide(4)">&#10095;</button>
+  <button class="details-btn" data-car="4">More Details</button>
+  <button class="add-to-cart-btn" data-car="4" data-name="Kia Seltos 2025" data-price="32000">Add to Cart</button>
+</div>
+
+<div class="car" id="car5">
+  <div class="slideshow-container">
+    <img src="images/img5.1.jpg" alt="Car 5" class="car-image">
+  </div>
+  <h2>Volkswagen GTI 2025</h2>
+  <p>Price: $26,800</p>
+  <button class="prev" onclick="prevSlide(5)">&#10094;</button>
+  <button class="next" onclick="nextSlide(5)">&#10095;</button>
+  <button class="details-btn" data-car="5">More Details</button>
+  <button class="add-to-cart-btn" data-car="5" data-name="Volkswagen GTI 2025" data-price="26800">Add to Cart</button>
+</div>
+
+<div class="car" id="car6">
+  <div class="slideshow-container">
+    <img src="images/img6.1.jpg" alt="Car 6" class="car-image">
+  </div>
+  <h2>Subaru Crosstrek 2025</h2>
+  <p>Price: $35,000</p>
+  <button class="prev" onclick="prevSlide(6)">&#10094;</button>
+  <button class="next" onclick="nextSlide(6)">&#10095;</button>
+  <button class="details-btn" data-car="6">More Details</button>
+  <button class="add-to-cart-btn" data-car="6" data-name="Subaru Crosstrek 2025" data-price="35000">Add to Cart</button>
+</div>
+
+<div class="car" id="car7">
+  <div class="slideshow-container">
+    <img src="images/img7.1.jpg" alt="Car 7" class="car-image">
+  </div>
+  <h2>Mazda CX-30 2025</h2>
+  <p>Price: $32,000</p>
+  <button class="prev" onclick="prevSlide(7)">&#10094;</button>
+  <button class="next" onclick="nextSlide(7)">&#10095;</button>
+  <button class="details-btn" data-car="7">More Details</button>
+  <button class="add-to-cart-btn" data-car="7" data-name="Mazda CX-30 2025" data-price="32000">Add to Cart</button>
+</div>
+
+<div class="car" id="car8">
+  <div class="slideshow-container">
+    <img src="images/img8.1.jpg" alt="Car 8" class="car-image">
+  </div>
+  <h2>Jeep Renegade 2025</h2>
+  <p>Price: $29,000</p>
+  <button class="prev" onclick="prevSlide(8)">&#10094;</button>
+  <button class="next" onclick="nextSlide(8)">&#10095;</button>
+  <button class="details-btn" data-car="8">More Details</button>
+  <button class="add-to-cart-btn" data-car="8" data-name="Jeep Renegade 2025" data-price="29000">Add to Cart</button>
+</div>
+
+<div class="car" id="car9">
+  <div class="slideshow-container">
+    <img src="images/img9.1.jpg" alt="Car 9" class="car-image">
+  </div>
+  <h2>e-tron GT quattro 2025</h2>
+  <p>Price: $135,000</p>
+  <button class="prev" onclick="prevSlide(9)">&#10094;</button>
+  <button class="next" onclick="nextSlide(9)">&#10095;</button>
+  <button class="details-btn" data-car="9">More Details</button>
+  <button class="add-to-cart-btn" data-car="9" data-name="e-tron GT quattro 2025" data-price="135000">Add to Cart</button>
+</div>
+</div>
+
+  <!-- ====== Modal for More Details ====== -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-description"></p>
+    </div>
+  </div>
+
+  <!-- ====== Cart Modal ====== -->
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="toggleCart()">&times;</span>
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <div id="cart-total">Total: £0</div>
+      <button onclick="location.href='checkout.html'" class="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </div>
+
+   <!-- ====== Coming Soon Slider Section ====== -->
+  <div class="coming-soon-slider">
+    <h2>Coming Soon to Our Dealership</h2>
+    <div class="slider-flex">
+      <div class="slide-content">
+        <div class="coming-slide" id="coming1">
+          <img src="images/coming1.jpg" alt="Coming Car 1" />
+          <p>2025 Ford Mustang GT – Performance and power meet modern style.</p>
+        </div>
+        <div class="coming-slide" id="coming2">
+          <img src="images/coming2.jpg" alt="Coming Car 2" />
+          <p>2025 Tesla Model Y – Sleek, safe, and fully electric innovation.</p>
+        </div>
+        <div class="coming-slide" id="coming3">
+          <img src="images/coming3.jpg" alt="Coming Car 3" />
+          <p>2025 BMW X3 – The perfect mix of luxury and utility.</p>
+        </div>
+        <div class="coming-slide" id="coming4">
+          <img src="images/coming4.jpg" alt="Coming Car 4" />
+          <p>2025 Mercedes-Benz EQB – Compact luxury meets electric power.</p>
+        </div>
+        <div class="coming-slide" id="coming5">
+          <img src="images/coming5.jpg" alt="Coming Car 5" />
+          <p>2025 Kia EV6 – Futuristic design and long-range performance.</p>
+        </div>
+        <div class="coming-slide" id="coming6">
+          <img src="images/coming6.jpg" alt="Coming Car 6" />
+          <p>2025 Lexus NX – Premium comfort and hybrid efficiency in one.</p>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="dealer-contact">
+        <h3>Contact Us</h3>
+        <p>Email: contactUs@SouthDealership.com</p>
+        <p>Phone: 07838 210062</p>
+        <p>Location: 018 Blakewood Dr Semmes, Alabama(AL), 36575</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== Account Modal for Create/Login ====== -->
+  <div id="accountModal" class="account-modal">
+    <div class="account-modal-content">
+      <span class="account-close">&times;</span>
+      <h2 id="formTitle">Create Account</h2>
+
+      <!-- CREATE ACCOUNT FORM -->
+      <form id="createForm" class="account-form">
+        <input type="text" id="name" placeholder="First Name" required />
+        <input type="text" id="surname" placeholder="Last Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="tel" id="phone" placeholder="Phone Number (07...)" required />
+        <input type="password" id="password" placeholder="Create Password" required />
+        <button type="submit">Create Account</button>
+      </form>
+
+      <!-- LOGIN FORM -->
+      <form id="loginForm" class="account-form" style="display: none;">
+        <input type="email" id="loginEmail" placeholder="Email" required />
+        <input type="password" id="loginPassword" placeholder="Password" required />
+        <button type="submit">Log In</button>
+      </form>
+
+      <!-- SWITCH BUTTONS -->
+      <div class="form-switch">
+        <button id="switchToLogin">Already have an account? Log In</button>
+        <button id="switchToCreate" style="display: none;">New here? Create Account</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

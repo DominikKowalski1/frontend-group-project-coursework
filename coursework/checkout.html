@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/x-icon" href="photos/favicon.svg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Dealership - Checkout</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <div class="logobar">
+    <a target="_self" href="index.html">
+        <img id="logo" src="photos/logo_colour.svg" alt="CARS 'R' US logo">
+    </a>
+   </div>
+  <!-- Header with navigation -->
+  <header>
+    <div class="topnav" id="myTopnav">
+  <a href="index.html" class="active"><img src="photos/home_icon_black.svg" width="24" height="24"> Home</a>
+  <a href="product.html" onmouseover="this.firstChild.src='photos/car_tag_icon_black.svg'" onmouseout="this.firstChild.src='photos/car_tag_icon_white.svg'"><img src="photos/car_tag_icon_white.svg" width="24" height="24"> Stock List</a>
+  <a href="checkout.html" onmouseover="this.firstChild.src='photos/shopping_cart_icon_black.svg'" onmouseout="this.firstChild.src='photos/shopping_cart_icon_white.svg'"><img src="photos/shopping_cart_icon_white.svg" width="24" height="24"> Checkout</a>
+  <a href="javascript:void(0);" class="icon" onclick="navbarFunction()">
+      <i class="fa fa-bars"></i>
+  </a>
+</div>
+<div class="banner-slideshow-container">
+  <img src="photos/banner_check_out.svg" style="width:100%" alt="Check Out">
+</div>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- Order Summary -->
+    <section class="order-summary">
+      <h2>Your Order</h2>
+      <div id="checkout-cart-items"></div>
+      <div id="checkout-cart-total" class="cart-total">Total: £0</div>
+    </section>
+
+    <!-- Billing & Payment Form -->
+    <section class="checkout-form">
+      <h2>Billing Details</h2>
+      <form id="checkoutForm">
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone" required />
+        </div>
+
+        <div class="form-group">
+          <label for="address">Street Address *</label>
+          <input type="text" id="address" name="address" required />
+        </div>
+
+        <div class="form-group">
+          <label for="city">City *</label>
+          <input type="text" id="city" name="city" required />
+        </div>
+
+        <div class="form-group">
+          <label for="postcode">Postcode *</label>
+          <input type="text" id="postcode" name="postcode" required />
+        </div>
+
+        <div class="form-group">
+          <label for="payment">Payment Method *</label>
+          <select id="payment" name="payment" required>
+            <option value="card">Credit/Debit Card</option>
+            <option value="paypal">PayPal</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Complete Purchase</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ====== Coming Soon Slider Section ====== -->
+  <div class="coming-soon-slider">
+    <h2>Coming Soon to Our Dealership</h2>
+    <div class="slider-flex">
+      <div class="slide-content">
+        <div class="coming-slide" id="coming1">
+          <img src="images/coming1.jpg" alt="Coming Car 1" />
+          <p>2025 Ford Mustang GT – Performance and power meet modern style.</p>
+        </div>
+        <div class="coming-slide" id="coming2">
+          <img src="images/coming2.jpg" alt="Coming Car 2" />
+          <p>2025 Tesla Model Y – Sleek, safe, and fully electric innovation.</p>
+        </div>
+        <div class="coming-slide" id="coming3">
+          <img src="images/coming3.jpg" alt="Coming Car 3" />
+          <p>2025 BMW X3 – The perfect mix of luxury and utility.</p>
+        </div>
+        <div class="coming-slide" id="coming4">
+          <img src="images/coming4.jpg" alt="Coming Car 4" />
+          <p>2025 Mercedes-Benz EQB – Compact luxury meets electric power.</p>
+        </div>
+        <div class="coming-slide" id="coming5">
+          <img src="images/coming5.jpg" alt="Coming Car 5" />
+          <p>2025 Kia EV6 – Futuristic design and long-range performance.</p>
+        </div>
+        <div class="coming-slide" id="coming6">
+          <img src="images/coming6.jpg" alt="Coming Car 6" />
+          <p>2025 Lexus NX – Premium comfort and hybrid efficiency in one.</p>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="dealer-contact">
+        <h3>Contact Us</h3>
+        <p>Email: contactUs@SouthDealership.com</p>
+        <p>Phone: 07838 210062</p>
+        <p>Location: 018 Blakewood Dr Semmes, Alabama(AL), 36575</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
+
+
